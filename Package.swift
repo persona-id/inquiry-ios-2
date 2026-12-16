@@ -50,52 +50,52 @@ let package = Package(
     .binaryTarget(
       name: "Persona2",
       url: "https://github.com/persona-id/inquiry-ios-2/releases/download/5.1.0-RC/Persona2.xcframework.zip",
-      checksum: "e002f0216e9043692b473af8e413cb1a92a7057a4d4e944c39bea962f4b7066a"
+      checksum: "24685b8d07b4c2d162f80d62e4a2a554a06d81893754667c1c6b5e5a50c5eded"
     ),
     .binaryTarget(
       name: "PersonaAnimations",
       url: "https://github.com/persona-id/inquiry-ios-2/releases/download/5.1.0-RC/PersonaAnimations.xcframework.zip",
-      checksum: "63bdcb9d6b0067e7e1cf522964317dc616f873bf07c0f270341a6ddbc9ae608c"
+      checksum: "adc97d4d78317cc97bdb573d682671cfbc0944cab16e1f77fd0d02f94d4f5e9f"
     ),
     .binaryTarget(
       name: "PersonaAssets",
       url: "https://github.com/persona-id/inquiry-ios-2/releases/download/5.1.0-RC/PersonaAssets.xcframework.zip",
-      checksum: "15d62521e3f5a290422a467474201880739b233fea28d7fc76ce729cefa931fd"
+      checksum: "8ef5feb06a296c4140057e732a128f8819824d2af1c19dd881ccb1d8fe99016f"
     ),
     .binaryTarget(
       name: "PersonaCallKit",
       url: "https://github.com/persona-id/inquiry-ios-2/releases/download/5.1.0-RC/PersonaCallKit.xcframework.zip",
-      checksum: "604e8f7bdb69976b8d4834693176abe4a7e56b07db8d4d1d0196149127934a93"
+      checksum: "011f5cbbdda3479eb97c77ea437ba771434a5b22fa09481fdba3591de22707bb"
     ),
     .binaryTarget(
       name: "PersonaNfc",
       url: "https://github.com/persona-id/inquiry-ios-2/releases/download/5.1.0-RC/PersonaNfc.xcframework.zip",
-      checksum: "4627fa42c9ba466d4bf894a3bef574eafc5ec31b783723195c5a2cd37fdccaf7"
+      checksum: "ed6eab1942c200d616e1870f7e53e8fe18691ef8ae4fa66de82605b987b515de"
     ),
     .binaryTarget(
       name: "PersonaSna",
       url: "https://github.com/persona-id/inquiry-ios-2/releases/download/5.1.0-RC/PersonaSna.xcframework.zip",
-      checksum: "21a5407027388d2db278ee79cd9f6d207592f72de87496ececcf6e010c8548fc"
+      checksum: "2608b4ae438f205c3867a9d731065f8e9dabaf714e52f0316d7172c37f6d13d3"
     ),
     .binaryTarget(
       name: "PersonaWebRtc",
       url: "https://github.com/persona-id/inquiry-ios-2/releases/download/5.1.0-RC/PersonaWebRtc.xcframework.zip",
-      checksum: "8f91c650f29cc4bf733391cdeb2aedabb2da867da912042dbc7033747a78d199"
+      checksum: "e421543c0becadb1a0c5b8ea74969d4f13959994648a0ed11d084be7dbac316f"
     ),
     .binaryTarget(
       name: "PersonaSentinel",
       url: "https://github.com/persona-id/inquiry-ios-2/releases/download/5.1.0-RC/PersonaSentinel.xcframework.zip",
-      checksum: "544b84b7b435741f8a8a5160351015efb712f10a924bf00cf0bfc14899c8fb51"
+      checksum: "4c79c2621237017c7f85e00ba7d7e6c15138c69a57e381f3912ddab482fc3457"
     ),
     .binaryTarget(
       name: "Persona2Protected",
       url: "https://github.com/persona-id/inquiry-ios-2/releases/download/5.1.0-RC/Persona2Protected.xcframework.zip",
-      checksum: "0f2bb96507ad689c55959c1e0e2603b742ae8686dd14b4081fc0eca5ce899505"
+      checksum: "be1f6f51ba61bfffeb054de085f695a89e8d500935db44a7cc808b0b1819a78f"
     ),
     .binaryTarget(
       name: "Persona2libloader",
       url: "https://github.com/persona-id/inquiry-ios-2/releases/download/5.1.0-RC/Persona2libloader.xcframework.zip",
-      checksum: "f0e973d917c4fc4ee17e8d95d4079545c557d44028baa2a96aa69ccdc27deb9c"
+      checksum: "c73ebc615850899b183be33f80e21f6af1d5cc23cb98569caf79041196288967"
     )
   ]
 )
